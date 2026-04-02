@@ -1,0 +1,9 @@
+# install-extensions README
+
+安装来自配置文件的插件列表。
+
+# activate event
+`onStartupFinished`: 此时激活的时候，ide-server 确保是已经由 bff 层正确写入了运行时配置
+
+# publish to open-vsx
+npx ovsx publish <file> -p <token>
